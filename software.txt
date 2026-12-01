@@ -5023,3 +5023,5 @@ Package: BamScaleR
 
 Package: hcocena
 
+Package: loopQTL
+

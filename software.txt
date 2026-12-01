@@ -5025,3 +5025,5 @@ Package: hcocena
 
 Package: loopQTL
 
+Package: conformeR
+

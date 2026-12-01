@@ -5027,3 +5027,5 @@ Package: loopQTL
 
 Package: conformeR
 
+Package: spatialLagGLM
+

@@ -4699,8 +4699,6 @@ Package: ClonalSim
 
 Package: GOaGO
 
-Package: BamScale
-
 Package: phylobar
 
 Package: augere.core

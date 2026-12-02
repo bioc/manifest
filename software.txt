@@ -5019,3 +5019,11 @@ Package: spiSEE
 
 Package: BamScaleR
 
+Package: hcocena
+
+Package: loopQTL
+
+Package: conformeR
+
+Package: spatialLagGLM
+

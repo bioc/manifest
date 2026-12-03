@@ -476,3 +476,21 @@ Package: Chromatograms
 Package: MsBackendMetaboLights
 
 Package: MsBackendMsp
+
+Package: lcmsPlot
+
+Package: faahKO
+
+Package: rawrr
+
+Package: MsBackendRawFileReader
+
+Package: msPurity
+
+Package: MsBackendParquet
+
+Package: CAMERA
+
+Package: tartare
+
+Package: SpectraQL

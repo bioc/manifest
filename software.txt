@@ -5037,3 +5037,5 @@ Package: looOmics
 
 Package: TriGer
 
+Package: scGenePanel
+

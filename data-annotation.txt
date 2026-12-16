@@ -109,3 +109,5 @@ Package: JASPAR
 
 Package: TxDb.Gmax.JGI.Gmv4
 
+Package: SpaMTPdb
+

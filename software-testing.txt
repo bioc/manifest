@@ -494,3 +494,5 @@ Package: CAMERA
 Package: tartare
 
 Package: SpectraQL
+
+Package: RUVSeq

@@ -5059,3 +5059,5 @@ Package: CPTACdata
 
 Package: methylVCF
 
+Package: geneticumap
+

@@ -5061,3 +5061,5 @@ Package: methylVCF
 
 Package: geneticumap
 
+Package: huGSVspliceR
+
